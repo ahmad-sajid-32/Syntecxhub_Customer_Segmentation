@@ -415,4 +415,4 @@ Current status:
 
 ## Internship Context
 
-This project is being developed by \*\*Ahmad Sajid\*\* as part of the **Syntecxhub Machine Learning Internship** Week 3 task on \*\*Customer Segmentation\*\*.
+This project is being developed by **Ahmad Sajid** as part of the **Syntecxhub Machine Learning Internship** Week 3 task on **Customer Segmentation**.
