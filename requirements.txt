@@ -1,0 +1,5 @@
+# Runtime dependencies for the Customer Segmentation project
+numpy==2.3.4
+pandas==3.0.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
